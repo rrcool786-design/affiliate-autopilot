@@ -52,7 +52,8 @@
     width:30px;height:30px;border-radius:9px;background:var(--forest);color:#faf7f1;
     display:grid;place-items:center;font-family:"Fraunces",Georgia,serif;font-size:14px;font-weight:600;letter-spacing:.02em
   }
-  .brand-name{font-size:12.5px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--forest)}
+  .brand-name{font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--forest);white-space:nowrap}
+  @media(min-width:400px){.brand-name{font-size:12.5px;letter-spacing:.13em}}
   .tag-ad{
     font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#8a8f92;
     border:1px solid var(--line);border-radius:999px;padding:4px 10px;white-space:nowrap
@@ -193,6 +194,7 @@
   }
   #sticky.on{transform:translateY(0)}
   #sticky .btn{padding:14px 18px;font-size:15.5px;box-shadow:0 10px 22px -12px rgba(194,65,45,.8)}
+  @media(max-width:719px){body{padding-bottom:78px}}
   @media(min-width:720px){#sticky{display:none}}
   @media(min-width:640px){.btn{width:auto;min-width:340px}}
   @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto}}
