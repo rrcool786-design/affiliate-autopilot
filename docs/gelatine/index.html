@@ -4,116 +4,359 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Why Thousands Are Adding This 10-Second "Gelatin Routine" To Their Morning Coffee</title>
-<meta name="description" content="A plain-English look at why morning protein and gut-friendly habits may help with cravings, and the 10-second warm water + gelatin routine that thousands of US readers now start their day with.">
+<meta name="description" content="A plain-English look at the 10-second warm water and gelatin habit thousands of US readers now start their morning with, and why the timing may matter more than the ingredient.">
 <meta name="robots" content="index, follow">
-<script src="https://cdn.tailwindcss.com"></script>
+<meta property="og:title" content="The 10-Second 'Gelatin Routine' Thousands Are Adding To Their Morning Coffee">
+<meta property="og:description" content="One glass of warm water. One scoop of gelatin. Before the coffee. Here is the plain version.">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:type" content="article">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f4b3a'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' fill='%23faf7f1' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  html { scroll-behavior: smooth; }
-  body, h1, h2, h3, h4, p, li, a, span, div, summary, strong { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important; }
-  body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  .prose p { margin-bottom: 1rem; line-height: 1.75; }
-  .cta-shadow { box-shadow: 0 10px 25px -8px rgba(220, 38, 38, .55); }
+  :root{
+    --paper:#faf7f1;
+    --paper-2:#f3ede2;
+    --ink:#151a1c;
+    --ink-soft:#4a5154;
+    --forest:#1f4b3a;
+    --forest-soft:#e6efe9;
+    --clay:#c2412d;
+    --line:rgba(21,26,28,.12);
+    --max:760px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+  .serif{font-family:"Fraunces",Georgia,"Times New Roman",serif}
+
+  /* progress */
+  #bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--clay);z-index:60;transition:width .1s linear}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(250,247,241,.92);
+    backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line);
+  }
+  .site-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .mark{
+    width:30px;height:30px;border-radius:9px;background:var(--forest);color:#faf7f1;
+    display:grid;place-items:center;font-family:"Fraunces",Georgia,serif;font-size:14px;font-weight:600;letter-spacing:.02em
+  }
+  .brand-name{font-size:12.5px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--forest)}
+  .tag-ad{
+    font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#8a8f92;
+    border:1px solid var(--line);border-radius:999px;padding:4px 10px;white-space:nowrap
+  }
+
+  /* article head */
+  article{padding-top:28px}
+  .kicker{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--clay);font-weight:600;margin:0 0 14px}
+  h1{
+    font-family:"Fraunces",Georgia,serif;font-weight:600;letter-spacing:-.015em;
+    font-size:clamp(29px,7.2vw,46px);line-height:1.1;margin:0 0 18px
+  }
+  h1 em{font-style:normal;color:var(--forest)}
+  .standfirst{font-size:clamp(17px,4.4vw,20px);line-height:1.6;color:var(--ink-soft);margin:0 0 22px}
+  .byline{display:flex;align-items:center;gap:12px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .avatar{
+    width:38px;height:38px;border-radius:50%;background:var(--forest-soft);color:var(--forest);
+    display:grid;place-items:center;font-weight:600;font-size:13px;flex:0 0 auto
+  }
+  .byline b{display:block;font-size:14px;font-weight:600}
+  .byline small{display:block;font-size:12px;color:#7d8487}
+
+  /* hero */
+  figure.hero{margin:24px 0 8px}
+  figure.hero img{width:100%;border-radius:18px;aspect-ratio:16/11;object-fit:cover;box-shadow:0 24px 50px -30px rgba(21,26,28,.5)}
+  figcaption{font-size:12px;color:#8a8f92;margin-top:9px;line-height:1.5}
+
+  /* body copy */
+  .body p{margin:0 0 18px;color:#2a2f31}
+  .body p.lead::first-letter{
+    float:left;font-family:"Fraunces",Georgia,serif;font-size:58px;line-height:.82;font-weight:600;
+    padding:6px 10px 0 0;color:var(--forest)
+  }
+  h2{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(23px,5.6vw,30px);line-height:1.25;letter-spacing:-.01em;margin:44px 0 14px}
+  h3{font-size:17px;font-weight:600;margin:28px 0 10px}
+  .body strong{font-weight:600}
+  .body em{font-style:italic}
+  .rule{height:1px;background:var(--line);border:0;margin:38px 0}
+  .drop-quote{
+    margin:30px 0;padding:22px 24px;border-left:3px solid var(--clay);background:#fff;
+    border-radius:0 14px 14px 0;font-size:19px;line-height:1.55;color:#2a2f31
+  }
+  .drop-quote span{display:block;margin-top:10px;font-size:12.5px;letter-spacing:.04em;color:#8a8f92;text-transform:uppercase}
+
+  /* stat strip */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:26px 0}
+  .stats div{background:#fff;padding:16px 12px;text-align:center}
+  .stats b{display:block;font-family:"Fraunces",Georgia,serif;font-size:24px;color:var(--forest);line-height:1.2}
+  .stats small{font-size:11.5px;letter-spacing:.04em;color:#7d8487;text-transform:uppercase}
+
+  /* steps */
+  ol.steps{list-style:none;counter-reset:s;padding:0;margin:22px 0 26px}
+  ol.steps li{counter-increment:s;position:relative;padding:0 0 20px 54px;margin:0}
+  ol.steps li::before{
+    content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;
+    background:var(--forest);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:600;
+    font-family:"Fraunces",Georgia,serif
+  }
+  ol.steps li::after{content:"";position:absolute;left:16.5px;top:40px;bottom:6px;width:1px;background:var(--line)}
+  ol.steps li:last-child::after{display:none}
+  ol.steps b{display:block;font-size:16px;font-weight:600;margin-bottom:2px}
+  ol.steps span{font-size:15px;color:#5a6164;line-height:1.6}
+
+  /* cta blocks */
+  .cta{
+    margin:36px 0;padding:26px 22px;border-radius:20px;text-align:center;background:#fff;
+    border:1px solid var(--line);box-shadow:0 20px 45px -34px rgba(21,26,28,.55)
+  }
+  .cta .eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);font-weight:700;margin:0 0 8px}
+  .cta h4{font-family:"Fraunces",Georgia,serif;font-size:21px;line-height:1.3;margin:0 0 8px;font-weight:600}
+  .cta p{margin:0 0 18px;font-size:15px;color:#5a6164}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;width:100%;
+    background:var(--clay);color:#fff;text-decoration:none;font-weight:700;font-size:16.5px;
+    padding:16px 24px;border-radius:13px;border:1px solid rgba(0,0,0,.06);
+    box-shadow:0 14px 26px -14px rgba(194,65,45,.75);transition:transform .15s ease,box-shadow .15s ease,background .15s ease
+  }
+  .btn:hover{background:#ad3a27;transform:translateY(-1px)}
+  .btn:active{transform:translateY(0)}
+  .btn svg{flex:0 0 auto}
+  .micro{font-size:11.5px;color:#9aa0a3;margin:11px 0 0}
+  .cta.dark{background:var(--forest);border-color:transparent;color:#f6f3ec}
+  .cta.dark .eyebrow{color:#d9b489}
+  .cta.dark p{color:rgba(246,243,236,.78)}
+  .cta.dark .btn{background:#f6f3ec;color:var(--forest);box-shadow:none}
+  .cta.dark .btn:hover{background:#fff}
+  .cta.dark .micro{color:rgba(246,243,236,.55)}
+
+  /* compare table */
+  .compare{width:100%;border-collapse:separate;border-spacing:0;font-size:14.5px;margin:20px 0 8px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .compare th,.compare td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  .compare thead th{background:var(--paper-2);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#6b7275}
+  .compare tbody tr:last-child td{border-bottom:0}
+  .compare td.good{color:var(--forest);font-weight:600}
+
+  /* inline photo */
+  figure.inline{margin:30px 0}
+  figure.inline img{width:100%;border-radius:16px;aspect-ratio:3/2;object-fit:cover}
+
+  /* faq */
+  .faq{border-top:1px solid var(--line);margin-top:14px}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{
+    cursor:pointer;list-style:none;padding:17px 34px 17px 0;position:relative;
+    font-weight:600;font-size:16px;line-height:1.5
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{
+    content:"";position:absolute;right:6px;top:50%;width:9px;height:9px;
+    border-right:2px solid var(--forest);border-bottom:2px solid var(--forest);
+    transform:translateY(-70%) rotate(45deg);transition:transform .2s ease
+  }
+  .faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+  .faq .ans{padding:0 34px 18px 0;font-size:15.5px;color:#4a5154;line-height:1.65}
+
+  /* author box */
+  .authorbox{display:flex;gap:16px;align-items:flex-start;background:var(--paper-2);border-radius:16px;padding:20px;margin:34px 0}
+  .authorbox .avatar{width:46px;height:46px;font-size:14px}
+  .authorbox p{font-size:14px;line-height:1.6;color:#4a5154;margin:4px 0 0}
+
+  /* footer */
+  footer.site{margin-top:50px;border-top:1px solid var(--line);background:#f4efe5;padding:36px 0 42px}
+  footer.site h2{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;font-family:"Inter",sans-serif;font-weight:700;color:#6b7275;margin:0 0 16px}
+  footer.site p{font-size:13px;line-height:1.7;color:#5f6669;margin:0 0 14px}
+  footer.site strong{color:#3c4245}
+  footer .legal{border-top:1px solid var(--line);margin-top:16px;padding-top:18px;font-size:12px;color:#8a8f92}
+  footer details{border:1px solid var(--line);border-radius:12px;background:#fff;padding:14px 16px;margin:0 0 10px}
+  footer summary{cursor:pointer;font-size:13.5px;font-weight:600;color:#3c4245}
+  footer details p{margin:10px 0 0;font-size:12.5px}
+  .footgrid{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:12px;color:#8a8f92;margin-top:18px}
+  .footgrid a{text-decoration:none;border-bottom:1px solid rgba(138,143,146,.4)}
+
+  /* sticky mobile bar */
+  #sticky{
+    position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(250,247,241,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);
+    transform:translateY(120%);transition:transform .25s ease
+  }
+  #sticky.on{transform:translateY(0)}
+  #sticky .btn{padding:14px 18px;font-size:15.5px;box-shadow:0 10px 22px -12px rgba(194,65,45,.8)}
+  @media(min-width:720px){#sticky{display:none}}
+  @media(min-width:640px){.btn{width:auto;min-width:340px}}
+  @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto}}
 </style>
 </head>
-<body class="bg-[#fdfbf7] text-[#1f2328] antialiased">
+<body>
+<div id="bar"></div>
 
-<!-- ===== Top bar ===== -->
-<header class="sticky top-0 z-30 bg-[#fdfbf7]/95 backdrop-blur border-b border-black/5">
-  <div class="max-w-2xl mx-auto px-4 py-3 flex items-center justify-between">
-    <span class="text-sm font-semibold tracking-wide text-[#2f6f4f]">MORNING HABITS REVIEW</span>
-    <span class="text-[11px] uppercase tracking-widest text-black/40">Advertorial</span>
+<header class="site">
+  <div class="wrap site-inner">
+    <a class="brand" href="#top">
+      <span class="mark">M</span>
+      <span class="brand-name">Morning Habits Review</span>
+    </a>
+    <span class="tag-ad">Advertorial</span>
   </div>
 </header>
 
-<main class="max-w-2xl mx-auto px-4 pb-16">
+<main id="top">
+<div class="wrap">
 
-  <!-- ===== Headline ===== -->
-  <article class="pt-7">
-    <p class="text-[11px] uppercase tracking-widest text-black/40 mb-3">Wellness &middot; Morning Routines &middot; 6 min read</p>
-    <h1 class="text-3xl sm:text-4xl font-bold leading-tight mb-4">
-      Why Thousands Are Adding This 10-Second &ldquo;Gelatin Routine&rdquo; To Their Morning Coffee
-    </h1>
-    <p class="text-lg text-black/70 leading-relaxed mb-5">
-      It is not a pill, it is not a cleanse, and it costs less than one coffee. Here is the plain version of what people are actually doing &mdash; and why nutrition-minded readers say the timing matters more than the ingredient.
+  <article>
+    <p class="kicker">Morning Routines · Reader Q&amp;A</p>
+    <h1>Why Thousands Are Adding This 10-Second <em>&ldquo;Gelatin Routine&rdquo;</em> To Their Morning Coffee</h1>
+    <p class="standfirst">
+      It is not a pill, it is not a cleanse, and it costs less than one coffee.
+      Here is the plain version of what people are actually doing &mdash; and why the timing matters more than the ingredient.
     </p>
-    <div class="flex items-center gap-3 text-sm text-black/50 border-y border-black/10 py-3 mb-7">
-      <div class="w-9 h-9 rounded-full bg-[#2f6f4f]/10 flex items-center justify-center font-semibold text-[#2f6f4f]">MH</div>
+
+    <div class="byline">
+      <div class="avatar">MH</div>
       <div>
-        <div class="font-medium text-black/70">Morning Habits Review Editorial</div>
-        <div class="text-xs">Updated for US readers &middot; Educational content only</div>
+        <b>Morning Habits Review &mdash; Editorial Desk</b>
+        <small>Updated December 2026 · 6 min read · Not medical advice</small>
       </div>
     </div>
 
-    <div class="prose text-[17px] text-black/80">
-      <p>
+    <figure class="hero">
+      <img src="img/hero.jpg" alt="A glass of warm water with a spoon of gelatin dissolving, beside half a lemon on a sunlit kitchen counter" width="1184" height="880" fetchpriority="high">
+      <figcaption>Warm, not boiling. A small glass before the coffee is the whole idea.</figcaption>
+    </figure>
+
+    <div class="body">
+      <p class="lead">
         Most people who struggle with cravings have tried a supplement at some point. The pattern is familiar: buy a tub, take it for nine days, forget it, and feel worse about the money than about the habit.
       </p>
       <p>
         The reason is rarely discipline. It is timing. The first thing you put in your body in the morning sets how the next four hours feel. For a lot of people, that first thing is coffee on an empty stomach.
       </p>
 
-      <h2 class="text-2xl font-bold mt-8 mb-3">Why the pills often disappoint</h2>
+      <div class="stats">
+        <div><b>10 sec</b><small>To make</small></div>
+        <div><b>1</b><small>Ingredient</small></div>
+        <div><b>$0.25</b><small>Per glass*</small></div>
+      </div>
+      <p class="micro" style="margin:-10px 0 26px">*Rough supermarket cost of plain gelatin per serving. Prices vary by store.</p>
+
+      <h2>Why the pills often disappoint</h2>
       <p>
-        Many diet products are built around stimulants or fiber blends. They can make you feel something for an hour. They do not change what your morning looks like, and they do not change the fact that you are hungry by 11 a.m. with no plan.
+        Many diet products are built around stimulants or fibre blends. They can make you feel something for an hour. They do not change what your morning looks like, and they do not change the fact that you are hungry by 11 a.m. with no plan.
       </p>
       <p>
         Registered dietitians tend to say the same simple thing in different words: steady protein early, plus water, plus a calmer start, is easier to keep than a tablet you have to remember. Boring, but repeatable.
       </p>
 
-      <h2 class="text-2xl font-bold mt-8 mb-3">What the &ldquo;gelatin routine&rdquo; actually is</h2>
+      <div class="drop-quote">
+        &ldquo;The habit that sticks is the one attached to something you already do every day. Nobody needs another bottle on the counter.&rdquo;
+        <span>Common view among habit researchers</span>
+      </div>
+
+      <h2>What the &ldquo;gelatin routine&rdquo; actually is</h2>
       <p>
-        It takes about ten seconds and uses one ingredient most US kitchens already have:
+        It takes about ten seconds, and it uses one ingredient most US kitchens already have.
       </p>
-      <ul class="list-disc pl-6 mb-4 space-y-1">
-        <li>One small glass of <strong>warm</strong> water &mdash; warm, not boiling</li>
-        <li>One scoop of plain, unflavored gelatin</li>
-        <li>A squeeze of lemon</li>
-        <li>Stir until it goes clear, then drink it <em>before</em> your coffee</li>
-      </ul>
+
+      <ol class="steps">
+        <li><b>Warm the water</b><span>One small glass of warm water &mdash; warm, not boiling. Hot water makes it taste like stock.</span></li>
+        <li><b>Add one scoop of plain gelatin</b><span>Unflavoured, the kind sold for baking. About a teaspoon to a tablespoon.</span></li>
+        <li><b>Stir and add lemon</b><span>Stir until the water goes clear, then a squeeze of lemon for taste.</span></li>
+        <li><b>Drink it before the coffee</b><span>Not after. After means &ldquo;when I remember&rdquo;, and you will not remember.</span></li>
+      </ol>
+
       <p>
         Gelatin is cooked collagen, and it is mostly protein. A little protein first thing is not a magic switch. It is simply a gentler start than coffee on an empty stomach, and many people find the mid-morning hunger is quieter when they do it.
       </p>
 
-      <h2 class="text-2xl font-bold mt-8 mb-3">Why people say the timing is the trick</h2>
+      <figure class="inline">
+        <img src="img/flatlay.jpg" alt="Flat lay of a glass of lemon water, a bowl of gelatin powder, a spoon and a cup of black coffee" width="1248" height="832" loading="lazy">
+        <figcaption>Four things on the counter: glass, gelatin, lemon, spoon. The coffee comes second.</figcaption>
+      </figure>
+
+      <div class="cta">
+        <p class="eyebrow">The full walkthrough</p>
+        <h4>A 2-minute breakdown of the routine</h4>
+        <p>The exact measurements, the water temperature, and the mistakes people make in week one.</p>
+        <a class="btn" href="https://mwzenith.com/12163/12338/7/" rel="nofollow sponsored noopener" target="_blank" data-cta="top">
+          Watch The Full 2-Minute Breakdown
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <p class="micro">Free to read · Affiliate link · see disclosure below</p>
+      </div>
+
+      <h2>Why people say the timing is the trick</h2>
       <p>
         Because the habit is attached to something you already do every single day. You do not need a reminder app or a new bottle on the counter. The coffee is the trigger, the glass comes first, and the routine survives busy weeks.
       </p>
 
-      <!-- ===== CTA 1 ===== -->
-      <div class="not-prose my-9 rounded-2xl bg-white border border-black/10 p-5 sm:p-6 text-center">
-        <p class="text-sm font-semibold tracking-wide text-[#2f6f4f] mb-2">THE FULL WALKTHROUGH</p>
-        <p class="text-black/70 mb-5">A 2-minute breakdown of the routine, the exact measurements, and the common mistakes (cold water is one of them).</p>
-        <a href="https://mwzenith.com/12163/12338/7/" rel="nofollow sponsored noopener" target="_blank" data-cta="top" class="cta-shadow inline-block w-full sm:w-auto rounded-xl bg-red-600 px-7 py-4 text-base sm:text-lg font-bold text-white hover:bg-red-700 transition">
-          Watch The Full 2-Minute Breakdown &raquo;
-        </a>
-        <p class="text-[11px] text-black/40 mt-3">Free to read. Affiliate link &mdash; see disclosure below.</p>
-      </div>
+      <h2>Three mistakes people make in week one</h2>
+      <table class="compare">
+        <thead>
+          <tr><th>Mistake</th><th>What to do instead</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Cold water</td><td class="good">Warm water &mdash; it dissolves in seconds instead of clumping</td></tr>
+          <tr><td>Doing it after coffee</td><td class="good">First glass of the day, before the coffee</td></tr>
+          <tr><td>Expecting change in 3 days</td><td class="good">Judge it on mornings over two weeks, not on a scale</td></tr>
+        </tbody>
+      </table>
 
-      <h2 class="text-2xl font-bold mt-8 mb-3">Three mistakes people make in week one</h2>
-      <p>
-        <strong>1. Cold water.</strong> It clumps into a jelly blob and tastes unpleasant. Warm water dissolves it in seconds.<br>
-        <strong>2. Doing it after coffee.</strong> After means "when I remember", and you will not. Before means it happens.<br>
-        <strong>3. Expecting a transformation in three days.</strong> This is a small morning habit. Judge it on mornings, not on a scale.
-      </p>
       <p>
         What readers tend to report is modest and honest: mornings feel less rushed, the 11 a.m. snack is smaller, and the routine is easy enough to keep. That is the whole claim. Nothing here treats, cures or prevents any disease.
       </p>
 
-      <h2 class="text-2xl font-bold mt-8 mb-3">Is it right for you?</h2>
+      <div class="cta dark">
+        <p class="eyebrow">Step by step</p>
+        <h4>Want the exact routine, written out?</h4>
+        <p>The same 10-second method, with the scoop size, the temperature, and what to avoid.</p>
+        <a class="btn" href="https://mwzenith.com/12163/12338/7/" rel="nofollow sponsored noopener" target="_blank" data-cta="middle">
+          Watch The Full 2-Minute Breakdown
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <p class="micro">No sign-up needed to watch</p>
+      </div>
+
+      <h2>Is it right for you?</h2>
       <p>
         Plain gelatin is a food, not a medicine, but it is not for everyone. If you are pregnant, breastfeeding, on a prescribed diet, or you have a medical condition, ask your doctor first. If you keep kosher, halal or a plant-based diet, check the source &mdash; standard gelatin is animal-derived, and there are alternatives.
       </p>
 
-      <!-- ===== CTA 2 ===== -->
-      <div class="not-prose my-9 rounded-2xl bg-[#2f6f4f] p-5 sm:p-6 text-center text-white">
-        <p class="text-lg font-bold mb-2">Want the exact routine, step by step?</p>
-        <p class="text-white/80 text-sm mb-5">The same 10-second method, with the measurements and what to avoid.</p>
-        <a href="https://mwzenith.com/12163/12338/7/" rel="nofollow sponsored noopener" target="_blank" data-cta="middle" class="inline-block w-full sm:w-auto rounded-xl bg-white px-7 py-4 text-base font-bold text-[#2f6f4f] hover:bg-white/90 transition">
-          Watch The Full 2-Minute Breakdown &raquo;
-        </a>
+      <h2>Questions readers ask</h2>
+      <div class="faq">
+        <details open>
+          <summary>Do I have to use gelatin, or will any protein work?</summary>
+          <div class="ans">Plain gelatin is the cheap, tasteless option most people use, but the point is protein first and coffee second. A spoon of collagen powder or a small protein shake does the same job for most people. Pick the one you will actually repeat.</div>
+        </details>
+        <details>
+          <summary>How much gelatin is one serving?</summary>
+          <div class="ans">About a teaspoon to a tablespoon in a small glass of warm water. Start small &mdash; too much makes the drink thick and unpleasant, and you will not make it twice.</div>
+        </details>
+        <details>
+          <summary>Can I drink coffee at the same time?</summary>
+          <div class="ans">You can. The habit works better when the glass comes first, because the coffee is what reminds you to do it. Give the glass five minutes, then have the coffee.</div>
+        </details>
+        <details>
+          <summary>Will this help me lose weight?</summary>
+          <div class="ans">It is not a weight-loss product, and this page does not promise one. Some people say a protein-first start makes the mid-morning snack smaller. Individual results vary. No specific outcome is promised or guaranteed.</div>
+        </details>
+        <details>
+          <summary>Is it vegetarian?</summary>
+          <div class="ans">Standard gelatin is animal-derived, so it is not vegetarian. If that matters to you, look for a plant-based gelling agent or use a protein powder you already trust.</div>
+        </details>
       </div>
 
-      <h2 class="text-2xl font-bold mt-8 mb-3">The short version</h2>
+      <h2>The short version</h2>
       <p>
         Skip the forty-ingredient powders. Put one glass of warm water with a scoop of gelatin and a squeeze of lemon in front of your coffee, every morning for two weeks, and write down how your mornings feel. That is the entire experiment. It costs almost nothing and it takes ten seconds.
       </p>
@@ -121,58 +364,97 @@
         If you want the full walkthrough &mdash; the exact scoop size, the water temperature, and the three mistakes above &mdash; it is linked below.
       </p>
 
-      <!-- ===== CTA 3 ===== -->
-      <div class="not-prose my-10 rounded-2xl border-2 border-red-600/20 bg-white p-5 sm:p-6 text-center">
-        <p class="text-sm font-semibold tracking-wide text-red-700 mb-2">START TOMORROW MORNING</p>
-        <p class="text-black/70 mb-5">Two minutes to read. Ten seconds to make. One habit to keep.</p>
-        <a href="https://mwzenith.com/12163/12338/7/" rel="nofollow sponsored noopener" target="_blank" data-cta="bottom" class="cta-shadow inline-block w-full sm:w-auto rounded-xl bg-red-600 px-7 py-4 text-base sm:text-lg font-bold text-white hover:bg-red-700 transition">
-          Watch The Full 2-Minute Breakdown &raquo;
+      <div class="cta">
+        <p class="eyebrow">Start tomorrow morning</p>
+        <h4>Two minutes to read. Ten seconds to make.</h4>
+        <p>One habit, attached to the coffee you already drink.</p>
+        <a class="btn" href="https://mwzenith.com/12163/12338/7/" rel="nofollow sponsored noopener" target="_blank" data-cta="bottom">
+          Watch The Full 2-Minute Breakdown
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
+        <p class="micro">Affiliate link &mdash; we may earn a commission at no extra cost to you</p>
+      </div>
+
+      <div class="authorbox">
+        <div class="avatar">MH</div>
+        <div>
+          <b style="font-size:14px">Written by the Morning Habits Review editorial desk</b>
+          <p>We write plain-English explainers about small morning habits. We are not doctors and we do not give medical advice. Every claim on this page is either general nutrition information or a described personal experience.</p>
+        </div>
       </div>
     </div>
   </article>
-
-  <!-- ===== Compliance footer ===== -->
-  <footer class="border-t border-black/10 pt-8 text-[13px] leading-relaxed text-black/55">
-    <h2 class="font-bold text-black/70 text-sm uppercase tracking-widest mb-3">Important disclaimers</h2>
-
-    <p class="mb-4">
-      <strong class="text-black/70">Affiliate disclosure:</strong> This page contains affiliate links. If you buy through them, we may earn a commission at no extra cost to you. This does not change the price you pay, and it does not change what we write. We only link to products we would describe to a friend.
-    </p>
-
-    <p class="mb-4">
-      <strong class="text-black/70">FDA disclaimer:</strong> These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. The content on this page is for general educational purposes only and is not medical advice. It is not a substitute for advice from a qualified physician or registered dietitian. Always consult your healthcare provider before starting any supplement, food habit, or diet change, especially if you are pregnant, breastfeeding, taking medication, or have a medical condition. Individual results vary. No specific outcome is promised or guaranteed.
-    </p>
-
-    <p class="mb-4">
-      <strong class="text-black/70">Personal experience:</strong> Stories on this page describe individual experiences and are not typical results. Weight, appetite and digestion differ from person to person.
-    </p>
-
-    <details class="mb-4 rounded-xl bg-black/[0.03] p-4">
-      <summary class="cursor-pointer font-semibold text-black/70">Privacy Policy</summary>
-      <div class="mt-3 space-y-2">
-        <p>We do not ask you for your name, email or payment details on this page. We do not run our own accounts or collect form data here.</p>
-        <p>The third-party company we link to may use cookies or similar technology to measure clicks and sales, so that commissions can be credited. That company's own privacy policy applies once you leave this page.</p>
-        <p>Our host may keep standard server logs (IP address, browser type, page requested) for security and to count visits. We do not sell personal data. We do not knowingly collect data from children under 13.</p>
-        <p>If you are in California or the EU/UK, you have rights to access, correct or delete personal data held about you. Contact the site owner through the link in the profile that brought you here.</p>
-      </div>
-    </details>
-
-    <details class="mb-4 rounded-xl bg-black/[0.03] p-4">
-      <summary class="cursor-pointer font-semibold text-black/70">Terms &amp; Contact</summary>
-      <div class="mt-3 space-y-2">
-        <p>This is an independent review page. It is not the official website of any brand named here, and it is not endorsed by one.</p>
-        <p>All trademarks belong to their owners. Prices and offers are set by the seller and can change without notice.</p>
-        <p>For questions about an order, billing or a refund, contact the seller whose checkout you used. Their terms apply to your purchase.</p>
-      </div>
-    </details>
-
-    <p class="text-black/35 text-[12px] mt-6">&copy; <span id="yr">2026</span> Morning Habits Review. Educational content. Not medical advice. Affiliate links present.</p>
-  </footer>
+</div>
 </main>
+
+<footer class="site">
+  <div class="wrap">
+    <h2>Important disclaimers</h2>
+
+    <p>
+      <strong>Affiliate disclosure:</strong> This page contains affiliate links. If you buy through them, we may earn a commission at no extra cost to you. This does not change the price you pay, and it does not change what we write. We only link to products we would describe to a friend.
+    </p>
+
+    <p>
+      <strong>FDA disclaimer:</strong> These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. The content on this page is for general educational purposes only and is not medical advice. It is not a substitute for advice from a qualified physician or registered dietitian. Always consult your healthcare provider before starting any supplement, food habit, or diet change, especially if you are pregnant, breastfeeding, taking medication, or have a medical condition. Individual results vary. No specific outcome is promised or guaranteed.
+    </p>
+
+    <p>
+      <strong>Personal experience:</strong> Stories on this page describe individual experiences and are not typical results. Weight, appetite and digestion differ from person to person.
+    </p>
+
+    <details>
+      <summary>Privacy Policy</summary>
+      <p>We do not ask you for your name, email or payment details on this page. We do not run our own accounts or collect form data here.</p>
+      <p>The third-party company we link to may use cookies or similar technology to measure clicks and sales, so that commissions can be credited. That company's own privacy policy applies once you leave this page.</p>
+      <p>Our host may keep standard server logs (IP address, browser type, page requested) for security and to count visits. We do not sell personal data. We do not knowingly collect data from children under 13.</p>
+      <p>If you are in California or the EU/UK, you have rights to access, correct or delete personal data held about you. Contact the site owner through the link in the profile that brought you here.</p>
+    </details>
+
+    <details>
+      <summary>Terms &amp; Contact</summary>
+      <p>This is an independent review page. It is not the official website of any brand named here, and it is not endorsed by one.</p>
+      <p>All trademarks belong to their owners. Prices and offers are set by the seller and can change without notice.</p>
+      <p>For questions about an order, billing or a refund, contact the seller whose checkout you used. Their terms apply to your purchase.</p>
+    </details>
+
+    <div class="footgrid">
+      <span>&copy; <span id="yr">2026</span> Morning Habits Review</span>
+      <span>Educational content only</span>
+      <span>Not medical advice</span>
+      <span>Affiliate links present</span>
+    </div>
+    <p class="legal">This page is an advertisement. It is not a news article, and it is not affiliated with the brand it links to.</p>
+  </div>
+</footer>
+
+<div id="sticky">
+  <a class="btn" href="https://mwzenith.com/12163/12338/7/" rel="nofollow sponsored noopener" target="_blank" data-cta="sticky">
+    Watch The 2-Minute Breakdown
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+</div>
 
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();
+  (function(){
+    var bar = document.getElementById('bar');
+    var sticky = document.getElementById('sticky');
+    var ticking = false;
+    function onScroll(){
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      var y = h.scrollTop || document.body.scrollTop;
+      var pct = max > 0 ? (y / max) * 100 : 0;
+      bar.style.width = pct + '%';
+      sticky.classList.toggle('on', y > 520);
+      ticking = false;
+    }
+    window.addEventListener('scroll', function(){
+      if(!ticking){ ticking = true; requestAnimationFrame(onScroll); }
+    }, {passive:true});
+    onScroll();
+  })();
 </script>
 </body>
 </html>
